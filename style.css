@@ -35,3 +35,6 @@
 .eyebrow,.store-eyebrow{letter-spacing:.08em}.story-after-visual .story-follow{line-height:1.85}.played-heading{align-items:baseline}.words article sup{letter-spacing:.08em}.board-heading span:first-child{letter-spacing:.05em}
 
 @media(min-width:1050px){.played-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}.played-list .favorite-row{grid-template-columns:1fr;gap:8px;padding:13px 0}.played-list .favorite-cards{grid-template-columns:repeat(3,minmax(0,1fr))}.played-list .favorite-row:last-child{border-bottom:0}}
+
+/* A short account of real community work rather than titles alone. */
+.community-journey{grid-column:1/-1;display:grid;grid-template-columns:1.4fr 1fr;gap:20px;border-top:1px solid #455771;padding-top:16px}.community-journey article{min-width:0}.community-journey article+article{border-left:1px solid #455771;padding-left:20px}.community-journey small{display:block;color:#b9c7d7;font-size:12px;font-weight:650}.community-journey h4{font-size:16px;margin:6px 0;color:#eef2f5;line-height:1.5;word-break:keep-all}.community-journey p{font-size:14px;line-height:1.8;margin:5px 0 0;color:#b7c6d6;word-break:keep-all}@media(max-width:720px){.community-journey{grid-template-columns:1fr;gap:14px}.community-journey article+article{border-left:0;border-top:1px solid #455771;padding:13px 0 0}}
